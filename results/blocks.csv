@@ -1,0 +1,6 @@
+﻿Grup,Öznitelik,ROC-AUC,ss,F1 (Y),Doğruluk
+Yalnız cinsiyet + yaş + sigara,5,0.7778,0.0023,0.7211,0.7104
+Yalnız kan/idrar/tansiyon,16,0.7672,0.0018,0.6898,0.6968
+Demografi + vücut ölçüleri,15,0.7801,0.0023,0.7212,0.7114
+Demografi + kan/idrar/tansiyon,21,0.8196,0.0022,0.7384,0.7362
+Tümü,31,0.821,0.002,0.7398,0.7375
