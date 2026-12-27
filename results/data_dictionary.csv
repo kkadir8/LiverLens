@@ -1,0 +1,25 @@
+﻿Değişken,Açıklama,Tür,Birim / kategoriler,Eksik %,Rol
+sex,Cinsiyet,ikili,Male / Female,0.0,öznitelik
+age,Yaş (5 yıllık gruplar),sayısal,yıl,0.0,öznitelik
+height,Boy (5 cm'lik gruplar),sayısal,cm,0.0,öznitelik
+weight,Kilo (5 kg'lık gruplar),sayısal,kg,0.0,öznitelik
+waistline,Bel çevresi,sayısal,cm; 999 = kod,0.006,öznitelik
+sight_left,"Görme, sol göz",sayısal,ondalık keskinlik; 9.9 = görme yok,0.315,öznitelik
+sight_right,"Görme, sağ göz",sayısal,ondalık keskinlik; 9.9 = görme yok,0.314,öznitelik
+hear_left,"Duyma, sol kulak",ikili,"1 normal, 2 anormal",0.0,öznitelik
+hear_right,"Duyma, sağ kulak",ikili,"1 normal, 2 anormal",0.0,öznitelik
+SBP,Sistolik kan basıncı,sayısal,mmHg,0.0,öznitelik
+DBP,Diyastolik kan basıncı,sayısal,mmHg,0.0,öznitelik
+BLDS,Açlık kan şekeri,sayısal,mg/dL,0.0,öznitelik
+tot_chole,Toplam kolesterol,sayısal,mg/dL,0.0,öznitelik
+HDL_chole,HDL kolesterol,sayısal,mg/dL,0.0,öznitelik
+LDL_chole,LDL kolesterol,sayısal,mg/dL,0.0,öznitelik
+triglyceride,Trigliserit,sayısal,mg/dL,0.0,öznitelik
+hemoglobin,Hemoglobin,sayısal,g/dL,0.0,öznitelik
+urine_protein,İdrarda protein,sıralı,1 (-) ... 6 (+4),0.0,öznitelik
+serum_creatinine,Serum kreatinin,sayısal,mg/dL,0.0,öznitelik
+SGOT_AST,AST karaciğer enzimi,sayısal,IU/L,0.0,öznitelik
+SGOT_ALT,ALT karaciğer enzimi,sayısal,IU/L,0.0,öznitelik
+gamma_GTP,Gamma-GTP karaciğer enzimi,sayısal,IU/L; 999 = üst sınır,0.0,öznitelik
+SMK_stat_type_cd,Sigara durumu,kategorik,"1 hiç, 2 bırakmış, 3 içiyor",0.0,öznitelik
+DRK_YN,Alkol kullanımı,ikili,Y / N,0.0,hedef

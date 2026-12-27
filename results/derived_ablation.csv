@@ -1,0 +1,5 @@
+Model,Öznitelikler,ROC-AUC,ss
+Lojistik regresyon,türetilenler olmadan,0.8121,0.0025
+Lojistik regresyon,türetilenlerle,0.8136,0.0026
+Karar ağacı,türetilenler olmadan,0.7999,0.0031
+Karar ağacı,türetilenlerle,0.8005,0.0026
